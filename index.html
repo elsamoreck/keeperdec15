@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 Steps to Spotting High-Value Women Early</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --red: #E31C25;
+            --red-dark: #B8151C;
+            --black: #0A0A0A;
+            --off-black: #1A1A1A;
+            --off-black-2: #131313;
+            --white: #FFFFFF;
+            --off-white: #F5F5F5;
+            --gray: #888888;
+            --gray-dark: #555555;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            background: var(--black);
+            color: var(--white);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 24px;
+            position: relative;
+            background: var(--black);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(ellipse at 40% 30%, rgba(227, 28, 37, 0.1) 0%, transparent 50%),
+                radial-gradient(ellipse at 60% 70%, rgba(227, 28, 37, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.025;
+            pointer-events: none;
+        }
+
+        .hero-tag {
+            background: var(--red);
+            padding: 12px 28px;
+            margin-bottom: 32px;
+            position: relative;
+            z-index: 1;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .hero-tag span {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 14px;
+            letter-spacing: 5px;
+            color: var(--white);
+        }
+
+        .hero h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(44px, 10vw, 100px);
+            line-height: 0.88;
+            letter-spacing: 3px;
+            margin-bottom: 28px;
+            position: relative;
+            z-index: 1;
+            animation: slideUp 0.7s ease-out 0.1s backwards;
+        }
+
+        .hero h1 .accent {
+            color: var(--red);
+        }
+
+        .hero-sub {
+            font-size: 19px;
+            color: var(--gray);
+            max-width: 530px;
+            position: relative;
+            z-index: 1;
+            animation: fadeIn 0.9s ease-out 0.25s backwards;
+        }
+
+        .scroll-cue {
+            position: absolute;
+            bottom: 45px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2.5s infinite;
+        }
+
+        .scroll-cue .chevron {
+            width: 28px;
+            height: 28px;
+            border-right: 2px solid var(--red);
+            border-bottom: 2px solid var(--red);
+            transform: rotate(45deg);
+            opacity: 0.6;
+        }
+
+        /* Content */
+        .content {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .intro {
+            padding: 100px 0 90px;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .intro p {
+            font-size: 20px;
+            color: var(--off-white);
+            margin-bottom: 22px;
+        }
+
+        .intro p:first-child::first-letter {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 80px;
+            float: left;
+            line-height: 0.68;
+            margin-right: 14px;
+            margin-top: 16px;
+            color: var(--red);
+        }
+
+        /* Step Sections */
+        .step {
+            padding: 80px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .step-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 24px;
+            margin-bottom: 26px;
+        }
+
+        .step-num {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 72px;
+            line-height: 0.8;
+            color: var(--red);
+            opacity: 0.25;
+            flex-shrink: 0;
+        }
+
+        .step-title {
+            padding-top: 6px;
+        }
+
+        .step-title .tag {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 11px;
+            letter-spacing: 3px;
+            color: var(--gray);
+            margin-bottom: 6px;
+        }
+
+        .step-title h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 32px;
+            letter-spacing: 1px;
+            line-height: 1;
+        }
+
+        .step p {
+            font-size: 18px;
+            color: var(--off-white);
+            margin-bottom: 20px;
+        }
+
+        .step strong {
+            color: var(--white);
+            font-weight: 700;
+        }
+
+        .step em {
+            color: var(--red);
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        /* Signs Box */
+        .signs-box {
+            background: var(--off-black);
+            margin-top: 28px;
+            overflow: hidden;
+        }
+
+        .signs-box h3 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 12px;
+            letter-spacing: 3px;
+            padding: 16px 26px;
+            background: var(--off-black-2);
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .signs-box h3.green {
+            color: #2ECC71;
+        }
+
+        .signs-box h3.green::before {
+            content: '✓';
+        }
+
+        .signs-box h3.red {
+            color: var(--red);
+        }
+
+        .signs-box h3.red::before {
+            content: '✕';
+        }
+
+        .signs-list {
+            padding: 22px 26px;
+        }
+
+        .signs-list p {
+            font-size: 16px;
+            color: var(--off-white);
+            margin: 0 0 12px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .signs-list p:last-child {
+            margin-bottom: 0;
+        }
+
+        .signs-list p::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--gray);
+        }
+
+        /* Divider */
+        .divider {
+            padding: 70px 0;
+            text-align: center;
+        }
+
+        .divider p {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 26px;
+            letter-spacing: 2px;
+            color: var(--white);
+        }
+
+        .divider .accent {
+            color: var(--red);
+        }
+
+        .divider-bar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 22px;
+        }
+
+        .divider-bar span {
+            width: 60px;
+            height: 1px;
+            background: rgba(255,255,255,0.12);
+        }
+
+        .divider-bar .dot {
+            width: 10px;
+            height: 10px;
+            background: var(--red);
+        }
+
+        /* Bottom Block */
+        .bottom-block {
+            background: var(--red);
+            padding: 80px 50px;
+            margin: 80px -24px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .bottom-block::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+            pointer-events: none;
+        }
+
+        .bottom-block p {
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--white);
+            max-width: 580px;
+            margin: 0 auto;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 45px 24px;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            color: var(--gray-dark);
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        /* Animations */
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(10px); }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .step-header {
+                flex-direction: column;
+                gap: 12px;
+            }
+            
+            .step-num {
+                font-size: 56px;
+            }
+            
+            .step-title {
+                padding-top: 0;
+            }
+            
+            .divider p {
+                font-size: 22px;
+            }
+            
+            .bottom-block {
+                padding: 60px 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-tag">
+            <span>SELECTION GUIDE</span>
+        </div>
+        <h1>7 STEPS TO SPOTTING<br><span class="accent">HIGH-VALUE WOMEN</span><br>EARLY</h1>
+        <p class="hero-sub">Stop wasting months on the wrong person. Learn to identify quality before you invest your time, energy, and heart.</p>
+        <div class="scroll-cue">
+            <div class="chevron"></div>
+        </div>
+    </section>
+
+    <div class="content">
+
+        <section class="intro">
+            <p>Most men don't screen—they chase. Whoever shows them attention, whoever looks good enough, whoever says yes. Then they spend months or years discovering red flags they could have spotted in the first week.</p>
+            <p>High-value men do it differently. They evaluate early. They watch for specific signals. They know what genuine quality looks like—and they know what red flags are hiding behind an attractive face.</p>
+            <p>Here are seven ways to spot a high-value woman before you get too invested.</p>
+        </section>
+
+        <section class="step">
+            <div class="step-header">
+                <div class="step-num">01</div>
+                <div class="step-title">
+                    <div class="tag">STEP ONE</div>
+                    <h2>WATCH HOW SHE TREATS PEOPLE WHO CAN'T HELP HER</h2>
+                </div>
+            </div>
+            <p>Anyone can be charming to someone they want something from. <strong>The real test is how she treats people who offer her no benefit:</strong> the waiter, the Uber driver, the homeless person, the friend having a bad day.</p>
+            <p>A high-value woman is kind by default—not strategically. She treats people with basic dignity whether they're useful to her or not. <em>Her character doesn't change based on who's watching or what's at stake.</em></p>
+            <p>Pay close attention to these moments. They reveal the person she is when the mask drops.</p>
+            <div class="signs-box">
+                <h3 class="green">GREEN FLAGS</h3>
+                <div class="signs-list">
+                    <p>Says please and thank you to service workers without thinking</p>
+                    <p>Shows genuine interest in "unimportant" people's lives</p>
+                    <p>Doesn't complain about or mock people behind their backs</p>
+                </div>
+            </div>
+            <div class="signs-box">
+                <h3 class="red">RED FLAGS</h3>
+                <div class="signs-list">
+                    <p>Rude or dismissive to waiters, drivers, or staff</p>
+                    <p>Only turns on the charm when she needs something</p>
+                    <p>Constantly critical of other women, especially friends</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="step">
+            <div class="step-header">
+                <div class="step-num">02</div>
+                <div class="step-title">
+                    <div class="tag">STEP TWO</div>
+                    <h2>LISTEN TO HOW SHE TALKS ABOUT HER PAST</h2>
+                </div>
+            </div>
+            <p>Everyone has a past. What matters is how she frames it. <strong>Does she take ownership of her choices, or is she the victim in every story?</strong></p>
+            <p>A high-value woman can discuss past relationships, mistakes, and hardships without endless blame. She's done the work to understand her role in what happened. <em>She's learned, not just suffered.</em></p>
+            <p>Beware the woman whose exes were all crazy, whose bosses were all unfair, whose friends all betrayed her. The common denominator is usually not everyone else.</p>
+            <div class="signs-box">
+                <h3 class="green">GREEN FLAGS</h3>
+                <div class="signs-list">
+                    <p>"I could have handled that better" — takes responsibility</p>
+                    <p>Speaks about exes without venom or obsession</p>
+                    <p>Can name specific lessons she's learned from past pain</p>
+                </div>
+            </div>
+            <div class="signs-box">
+                <h3 class="red">RED FLAGS</h3>
+                <div class="signs-list">
+                    <p>Every ex was "toxic," "narcissistic," or "abusive"</p>
+                    <p>Blames external circumstances for all her problems</p>
+                    <p>Still bitter or emotionally activated about the past</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="step">
+            <div class="step-header">
+                <div class="step-num">03</div>
+                <div class="step-title">
+                    <div class="tag">STEP THREE</div>
+                    <h2>OBSERVE HER RELATIONSHIP WITH HER PHONE</h2>
+                </div>
+            </div>
+            <p>This sounds small but reveals a lot. <strong>Can she be present with you, or is her phone always competing for attention?</strong></p>
+            <p>A woman who can't put her phone down during a date is showing you her priorities. She's telling you that whatever's on that screen matters more than the person in front of her. <em>That pattern won't change once you're together.</em></p>
+            <p>High-value women are present. They can disconnect from the digital world and actually engage with the real one.</p>
+            <div class="signs-box">
+                <h3 class="green">GREEN FLAGS</h3>
+                <div class="signs-list">
+                    <p>Puts phone away during conversations without being asked</p>
+                    <p>Doesn't interrupt moments to photograph them</p>
+                    <p>Can go hours without checking notifications</p>
+                </div>
+            </div>
+            <div class="signs-box">
+                <h3 class="red">RED FLAGS</h3>
+                <div class="signs-list">
+                    <p>Phone is always in hand, always checking</p>
+                    <p>Interrupts conversation to respond to texts</p>
+                    <p>Seems more interested in documenting the date than experiencing it</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider">
+            <p>HIGH VALUE ISN'T <span class="accent">CLAIMED</span>.<br>IT'S <span class="accent">DEMONSTRATED</span>.</p>
+            <div class="divider-bar">
+                <span></span>
+                <div class="dot"></div>
+                <span></span>
+            </div>
+        </div>
+
+        <section class="step">
+            <div class="step-header">
+                <div class="step-num">04</div>
+                <div class="step-title">
+                    <div class="tag">STEP FOUR</div>
+                    <h2>NOTICE HOW SHE HANDLES DISAGREEMENT</h2>
+                </div>
+            </div>
+            <p>Early dating is usually agreeable—everyone's on their best behavior. But eventually, you'll disagree about something. <strong>Her response in that moment tells you everything about what conflict will look like long-term.</strong></p>
+            <p>A high-value woman can disagree without drama. She can hear your perspective, share hers, and navigate the difference like an adult. <em>She doesn't need to win every argument or punish you for having a different view.</em></p>
+            <p>Test this gently. Share an opinion she might not agree with. Watch what happens.</p>
+            <div class="signs-box">
+                <h3 class="green">GREEN FLAGS</h3>
+                <div class="signs-list">
+                    <p>Asks questions to understand your perspective</p>
+                    <p>Can say "I see it differently" without getting heated</p>
+                    <p>Doesn't hold grudges after a disagreement</p>
+                </div>
+            </div>
+            <div class="signs-box">
+                <h3 class="red">RED FLAGS</h3>
+                <div class="signs-list">
+                    <p>Gets defensive or aggressive when challenged</p>
+                    <p>Uses silent treatment or emotional withdrawal as weapons</p>
+                    <p>Brings up past disagreements to win current ones</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="step">
+            <div class="step-header">
+                <div class="step-num">05</div>
+                <div class="step-title">
+                    <div class="tag">STEP FIVE</div>
+                    <h2>LOOK AT THE QUALITY OF HER FRIENDSHIPS</h2>
+                </div>
+            </div>
+            <p>Show me her friends and I'll show you her future. <strong>The people she chooses to surround herself with reflect her values, her standards, and what she considers normal.</strong></p>
+            <p>A high-value woman has high-value friends—people who support her growth, call her out when needed, and have been around for years. <em>She invests in relationships that matter and doesn't constantly cycle through "best friends."</em></p>
+            <p>If she has no close friendships, or only friendships full of drama, pay attention. That pattern will extend to your relationship.</p>
+            <div class="signs-box">
+                <h3 class="green">GREEN FLAGS</h3>
+                <div class="signs-list">
+                    <p>Has long-term friendships that have weathered hard times</p>
+                    <p>Speaks about friends with warmth and loyalty</p>
+                    <p>Her friends seem like quality people you'd want to know</p>
+                </div>
+            </div>
+            <div class="signs-box">
+                <h3 class="red">RED FLAGS</h3>
+                <div class="signs-list">
+                    <p>"I don't really get along with other women"</p>
+                    <p>Constant friendship drama and falling outs</p>
+                    <p>No friendships lasting more than a few years</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="step">
+            <div class="step-header">
+                <div class="step-num">06</div>
+                <div class="step-title">
+                    <div class="tag">STEP SIX</div>
+                    <h2>ASSESS HER RELATIONSHIP WITH HERSELF</h2>
+                </div>
+            </div>
+            <p>Does she actually like herself? Not in a narcissistic way—in a grounded, healthy way. <strong>A woman who hasn't made peace with herself will look to you to fill that void.</strong> And that's a hole you can never fill.</p>
+            <p>High-value women have done inner work. They're not perfect, but they've developed self-awareness, self-compassion, and genuine self-respect. <em>They don't need a relationship to feel complete—they want one to complement a life that's already full.</em></p>
+            <p>Watch for signs of emotional stability, healthy boundaries, and a life she's built for herself.</p>
+            <div class="signs-box">
+                <h3 class="green">GREEN FLAGS</h3>
+                <div class="signs-list">
+                    <p>Comfortable being alone—doesn't need constant external validation</p>
+                    <p>Has hobbies, goals, and interests independent of dating</p>
+                    <p>Can acknowledge her flaws without spiraling into self-hate</p>
+                </div>
+            </div>
+            <div class="signs-box">
+                <h3 class="red">RED FLAGS</h3>
+                <div class="signs-list">
+                    <p>Constant need for reassurance about her worth or your interest</p>
+                    <p>No identity outside of relationships</p>
+                    <p>Extreme insecurity masked as confidence (or the reverse)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="step">
+            <div class="step-header">
+                <div class="step-num">07</div>
+                <div class="step-title">
+                    <div class="tag">STEP SEVEN</div>
+                    <h2>PAY ATTENTION TO HOW SHE MAKES YOU FEEL</h2>
+                </div>
+            </div>
+            <p>This is the most important—and most ignored—signal. <strong>After spending time with her, do you feel better or worse about yourself? Energized or drained? Calm or anxious?</strong></p>
+            <p>A high-value woman makes you feel like a better version of yourself. She encourages your growth, celebrates your wins, and creates an atmosphere where you can relax and be real. <em>Being with her feels like coming home, not walking on eggshells.</em></p>
+            <p>Trust your nervous system. If you consistently feel worse after seeing her—no matter how attractive she is—that's all the information you need.</p>
+            <div class="signs-box">
+                <h3 class="green">GREEN FLAGS</h3>
+                <div class="signs-list">
+                    <p>You feel calm, happy, and yourself around her</p>
+                    <p>She brings out your best qualities</p>
+                    <p>Time with her leaves you energized, not depleted</p>
+                </div>
+            </div>
+            <div class="signs-box">
+                <h3 class="red">RED FLAGS</h3>
+                <div class="signs-list">
+                    <p>Constant anxiety about saying or doing the wrong thing</p>
+                    <p>Feeling smaller, dumber, or less confident after seeing her</p>
+                    <p>Emotional exhaustion after every interaction</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="bottom-block">
+            <p>High-value women exist. But you won't find them if you're not looking—or if you're too blinded by attraction to see clearly. Use these seven steps early. Save yourself months of heartache. Invest only in women who deserve your time.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2025 ALL RIGHTS RESERVED</p>
+    </footer>
+
+</body>
+</html>
